@@ -1,14 +1,3 @@
-<p align="center">
-  <a href="https://github.com/cv-cat/XHS_ALL_IN_ONE" target="_blank">
-    <picture>
-      <img width="220" src="./author/logo.jpg" alt="XHS_ALL_IN_ONE logo">
-    </picture>
-  </a>
-</p>
-
-<div align="center">
-
-# XHS_ALL_IN_ONE
 
 **小红书一站式智能运营平台 — 采集、分析、AI 创作、自动发布，全链路闭环**
 
@@ -47,48 +36,6 @@
 ## 平台预览
 
 ### 账号矩阵 — 多账号绑定与健康管理
-
-支持绑定多个 PC / Creator 账号，扫码登录、手机验证码、Cookie 导入三种方式。Cookie 加密存储，2 小时自动健康巡检，过期自动通知。
-
-<img src="./static/frontend_1.jpg" width="600" />
-
-### 笔记发现 — 关键词搜索与详情预览
-
-输入关键词一键搜索小红书全站笔记，支持排序、类型、时间等多维筛选。点击笔记卡片打开详情抽屉，查看无水印原图、互动数据、评论区，一键保存到内容库。
-
-<img src="./static/frontend_2.jpg" width="600" />
-
-### 内容库 — 采集内容的统一管理
-
-所有采集到的笔记统一沉淀在内容库，属于平台用户而非某个 XHS 账号。卡片/列表双视图，支持自定义标签、关键词搜索、批量操作、JSON/CSV 导出。
-
-<img src="./static/frontend_3.jpg" width="600" />
-
-### 草稿工坊 — AI 改写与内容编辑
-
-三栏布局：草稿队列 + 编辑器 + AI 助手。从内容库深拷贝笔记进入草稿，AI 一键改写正文、润色标题、生成标签，拖拽排序图片素材，编辑完成直接送入发布中心。
-
-<img src="./static/frontend_4.jpg" width="600" />
-
-### 素材优化 — AI 图片润色
-
-选择草稿中的任意图片，添加参考图，输入润色指令，AI 生成优化后的图片并原位替换。当前素材和优化结果并排对比，点击即可放大预览。
-
-<img src="./static/frontend_5.jpg" width="600" />
-
-### 发布中心 — 一键发布到小红书
-
-预览草稿内容和图片素材，选择 Creator 账号，设置可见性和发布模式（立即/定时），发布校验通过后一键发布到小红书创作者平台。
-
-<img src="./static/frontend_6.jpg" width="600" />
-
-### 自动运营 — 全自动内容生产管线
-
-设置关键词和调度频率（每日/每周/自定义间隔），系统自动执行完整管线：搜索热门笔记 → AI 改写标题+正文 → 上传图片素材 → 通过 Creator API 自动发布。真正的无人值守。
-
-<img src="./static/frontend_7.jpg" width="600" />
-
----
 
 ## ⭐ 完整功能清单
 
@@ -243,44 +190,5 @@ scheduler:
 - AI 功能需在「模型配置」页面配置 OpenAI 兼容的 API 端点（支持火山引擎、阿里云百炼等）
 
 ---
-
-## 🧸 额外说明
-
-1. 感谢 Star ⭐ 和 Follow，项目会持续更新
-2. 作者联系方式在主页，有问题随时联系
-3. 欢迎 PR 和 Issue，也欢迎关注作者其他项目
-
-<div align="center">
-  <img src="./author/wx_pay.png" width="380px" alt="微信赞赏码">
-  <img src="./author/zfb_pay.jpg" width="380px" alt="支付宝收款码">
-</div>
-
----
-
-## 📈 Star History
-
-<a href="https://www.star-history.com/#cv-cat/XHS_ALL_IN_ONE&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=cv-cat/XHS_ALL_IN_ONE&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=cv-cat/XHS_ALL_IN_ONE&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=cv-cat/XHS_ALL_IN_ONE&type=Date" />
-  </picture>
-</a>
-
----
-
-## 🍔 交流群
-
-如果你对爬虫和 AI Agent 感兴趣，请加作者主页 wx 通过邀请加入群聊
-
-ps: 请加群18、19、20，人满或者过期 issue | wx 提醒
-
-| group18 | group19 | group20 |
-|:--:|:--:|:--:|
-| <img width="280" alt="group18" src="https://github.com/user-attachments/assets/2980ca3c-a971-40b7-bddc-eead474001cb" /> | <img width="280" alt="group19" src="https://github.com/user-attachments/assets/2fc0d033-79e3-4022-b220-b9521414547c" /> | <img width="280" alt="group20" src="https://github.com/user-attachments/assets/b97ed102-c30f-414a-a1c4-2b5590df8e87" /> |
-
----
-
-## License
 
 MIT License - see [LICENSE](LICENSE) for details.
